@@ -7,10 +7,10 @@ Architectures: iphoneos-arm
 Components: main
 Description: Côn Bằng TV cho iPhone / iPad iOS 5 / iOS 6 đã jailbreak — https://conbangtvlegacy.github.io
 MD5Sum:
- 648aa2b99b8de8c45eacb5f157a57992 4960 Packages
- a1800de89bb83dcf8ab01e0c2ab7c8d1 1296 Packages.gz
- a302985815b7d7187e60f9db1e4af09d 1570 Packages.bz2
+ f6f4aabf5ac2e2a160ad8b935719ed4f 4958 Packages
+ 5cea326fc48b4e8287ab1132df74e2d9 1292 Packages.gz
+ 68b8e554eb98ba027a56d1d87fb0270e 1550 Packages.bz2
 SHA256:
- 54b233699a498d26f6e4038755203d11fa3f4bd14fdd7c9e23a4388797fe0980 4960 Packages
- bb923acc092968c25ddc5f7dcb1736828ba6c0d19c0cea0a0927572b5460ac19 1296 Packages.gz
- e00c31a7d7f0434abc4a120450d844ab89a3feb99e72cd8ae4331c2f55762c75 1570 Packages.bz2
+ 950af2f42b27c996caeec283f00d26b83461bab4c9ecb6acd60b2a114647a6bf 4958 Packages
+ 6b7c976e89e427e75c9cd746c1e2453ea04f8f334b1175cf466f63f5f1f79bab 1292 Packages.gz
+ 813ccee42535163ee103d3e6c98c8d21938480777dbeda24ac4f848067cb6838 1550 Packages.bz2
