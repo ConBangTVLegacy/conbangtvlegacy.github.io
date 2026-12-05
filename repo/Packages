@@ -53,25 +53,6 @@ Depiction: https://conbangtvlegacy.github.io/repo/depiction.html
 Name: Côn Bằng TV Legacy — Hình nổi
 
 Package: vn.conbangtv.legacy
-Version: 0.6.6
-Architecture: iphoneos-arm
-Maintainer: Côn Bằng TV Legacy
-Installed-Size: 13496
-Depends: firmware (>= 5.0), uikittools
-Filename: debs/vn.conbangtv.legacy_0.6.6_iphoneos-arm.deb
-Size: 6704892
-MD5sum: a1cd9fc1e96a9b995fa3a7165ecbe9b0
-SHA1: 11b70a8c02a5dc553fc889bbbe7c81a6295ca537
-SHA256: 14f184c2225e3ece34507bf2a440bb242d168a8d34968e767d3218d446ab807c
-Section: Multimedia
-Homepage: https://repo.caominh.net/conbangtv/
-Description: Xem phim tu nhieu trang phim, gom ve mot trang chu - Con Bang TV cho iPhone / iPad iOS 5 / iOS 6. Tu cap nhat, dong bo voi tivi.
-Author: Côn Bằng TV Legacy
-Depiction: https://conbangtvlegacy.github.io/repo/depiction.html
-Icon: file:///Applications/ConBangTV.app/Icon@2x.png
-Name: Côn Bằng TV Legacy
-
-Package: vn.conbangtv.legacy
 Version: 0.6.7
 Architecture: iphoneos-arm
 Maintainer: Côn Bằng TV Legacy
@@ -101,6 +82,25 @@ Size: 6708338
 MD5sum: bf51c71830746b11e3c87904107c59f6
 SHA1: 77a6de69bc6bc3a037c61668227a455ddf15de82
 SHA256: 9a715e92f403581e5f3779586d42993e3dd46ab1e77be5404df46887de90cdf3
+Section: Multimedia
+Homepage: https://repo.caominh.net/conbangtv/
+Description: Xem phim tu nhieu trang phim, gom ve mot trang chu - Con Bang TV cho iPhone / iPad iOS 5 / iOS 6. Tu cap nhat, dong bo voi tivi.
+Author: Côn Bằng TV Legacy
+Depiction: https://conbangtvlegacy.github.io/repo/depiction.html
+Icon: file:///Applications/ConBangTV.app/Icon@2x.png
+Name: Côn Bằng TV Legacy
+
+Package: vn.conbangtv.legacy
+Version: 0.6.9
+Architecture: iphoneos-arm
+Maintainer: Côn Bằng TV Legacy
+Installed-Size: 13512
+Depends: firmware (>= 5.0), uikittools
+Filename: debs/vn.conbangtv.legacy_0.6.9_iphoneos-arm.deb
+Size: 6713608
+MD5sum: 0d12cc8abdfb1731cfbd9bc64e253967
+SHA1: 9a14c1ac20dfb50997bff61dee8382572918422e
+SHA256: 92e09eab1e377cf35ea7e0dd908075d599a7bbac8554f9e497bff13894807597
 Section: Multimedia
 Homepage: https://repo.caominh.net/conbangtv/
 Description: Xem phim tu nhieu trang phim, gom ve mot trang chu - Con Bang TV cho iPhone / iPad iOS 5 / iOS 6. Tu cap nhat, dong bo voi tivi.
