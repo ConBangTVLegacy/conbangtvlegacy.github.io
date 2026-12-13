@@ -1,22 +1,4 @@
 Package: vn.conbangtv.float
-Version: 0.2.0
-Architecture: iphoneos-arm
-Maintainer: Côn Bằng TV Legacy
-Installed-Size: 76
-Depends: mobilesubstrate, firmware (>= 6.0), vn.conbangtv.legacy (>= 0.5.10)
-Filename: debs/vn.conbangtv.float_0.2.0_iphoneos-arm.deb
-Size: 16350
-MD5sum: 0a00a5910c1129535c297a7fb26dc079
-SHA1: 3852c1d3df69d290c96704d1ff86161eef5fd84f
-SHA256: 8c9298698af6112b18e563dea7bafe6ebe8fd1a91ea1d2275baf5af31aa6c5fc
-Section: Tweaks
-Homepage: https://conbangtvlegacy.github.io/
-Description: Hinh trong hinh cho Con Bang TV Legacy tren iOS 5, 6 va 8: dang xem phim / kenh, bam "Hinh noi" - video thanh khung nho noi tren man hinh chinh va app khac (cham hai lan de doi co). Can khoi dong lai SpringBoard sau khi cai.
-Author: Côn Bằng TV Legacy
-Depiction: https://conbangtvlegacy.github.io/repo/depiction.html
-Name: Côn Bằng TV Legacy — Hình nổi
-
-Package: vn.conbangtv.float
 Version: 0.3.0
 Architecture: iphoneos-arm
 Maintainer: Côn Bằng TV Legacy
@@ -52,24 +34,23 @@ Author: Côn Bằng TV Legacy
 Depiction: https://conbangtvlegacy.github.io/repo/depiction.html
 Name: Côn Bằng TV Legacy — Hình nổi
 
-Package: vn.conbangtv.legacy
-Version: 0.6.7
+Package: vn.conbangtv.float
+Version: 0.4.1
 Architecture: iphoneos-arm
 Maintainer: Côn Bằng TV Legacy
-Installed-Size: 13512
-Depends: firmware (>= 5.0), uikittools
-Filename: debs/vn.conbangtv.legacy_0.6.7_iphoneos-arm.deb
-Size: 6707204
-MD5sum: 29ea8250007c6824c526bfcddf4fce61
-SHA1: fe8226192173d4fb3dcc81a96ac1e7295a215983
-SHA256: 1d7b1c49e7ec07e5ce0d4c1154805283282d7db8e0afccc0ff3fe09e3cbd5caf
-Section: Multimedia
+Installed-Size: 76
+Depends: mobilesubstrate, firmware (>= 5.0), vn.conbangtv.legacy (>= 0.6.8)
+Filename: debs/vn.conbangtv.float_0.4.1_iphoneos-arm.deb
+Size: 19976
+MD5sum: d502718c3a8b1bd48eb15ab62e7104e7
+SHA1: 00005f85cb2f4de6df4e929187a48347ddb43769
+SHA256: 41a972e0c0f3327af40c2fbd8c8f76741680d27758ae198842b9640370e04e8c
+Section: Tweaks
 Homepage: https://repo.caominh.net/conbangtv/
-Description: Xem phim tu nhieu trang phim, gom ve mot trang chu - Con Bang TV cho iPhone / iPad iOS 5 / iOS 6. Tu cap nhat, dong bo voi tivi.
+Description: Hinh trong hinh cho Con Bang TV Legacy tren iOS 5, 6 va 8: dang xem phim / kenh, bam "Hinh noi" - video thanh khung nho noi tren man hinh chinh va app khac (cham hai lan de doi co). Can khoi dong lai SpringBoard sau khi cai.
 Author: Côn Bằng TV Legacy
 Depiction: https://conbangtvlegacy.github.io/repo/depiction.html
-Icon: file:///Applications/ConBangTV.app/Icon@2x.png
-Name: Côn Bằng TV Legacy
+Name: Côn Bằng TV Legacy — Hình nổi
 
 Package: vn.conbangtv.legacy
 Version: 0.6.8
@@ -101,6 +82,25 @@ Size: 6713608
 MD5sum: 0d12cc8abdfb1731cfbd9bc64e253967
 SHA1: 9a14c1ac20dfb50997bff61dee8382572918422e
 SHA256: 92e09eab1e377cf35ea7e0dd908075d599a7bbac8554f9e497bff13894807597
+Section: Multimedia
+Homepage: https://repo.caominh.net/conbangtv/
+Description: Xem phim tu nhieu trang phim, gom ve mot trang chu - Con Bang TV cho iPhone / iPad iOS 5 / iOS 6. Tu cap nhat, dong bo voi tivi.
+Author: Côn Bằng TV Legacy
+Depiction: https://conbangtvlegacy.github.io/repo/depiction.html
+Icon: file:///Applications/ConBangTV.app/Icon@2x.png
+Name: Côn Bằng TV Legacy
+
+Package: vn.conbangtv.legacy
+Version: 0.7.0
+Architecture: iphoneos-arm
+Maintainer: Côn Bằng TV Legacy
+Installed-Size: 13596
+Depends: firmware (>= 5.0), uikittools
+Filename: debs/vn.conbangtv.legacy_0.7.0_iphoneos-arm.deb
+Size: 6757688
+MD5sum: 8a28ad136971fb38efdad88a7d3b4a2a
+SHA1: 02915252fa8b3e453c4ad2d246b69b10835cca9e
+SHA256: f9a153259865b6eee599e736b56d5853d4055375b75086c0a12ccb68f4b13c39
 Section: Multimedia
 Homepage: https://repo.caominh.net/conbangtv/
 Description: Xem phim tu nhieu trang phim, gom ve mot trang chu - Con Bang TV cho iPhone / iPad iOS 5 / iOS 6. Tu cap nhat, dong bo voi tivi.
