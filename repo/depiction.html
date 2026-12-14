@@ -27,6 +27,11 @@ a{color:#2A5DB0;text-decoration:none}
 .card li{position:relative;padding:10px 12px 10px 30px;border-top:1px solid #DCDCDC;font-size:14.5px;line-height:1.4;color:#222}
 .card li:first-child{border-top:0}
 .card li:before{content:"\2713";position:absolute;left:11px;top:10px;color:#385487;font-weight:bold}
+/* Khối lưu ý (quảng cáo cờ bạc): bảng vàng nhạt, dấu «!» cam thay dấu tích */
+.card.warn h2{color:#8A4B08}
+.card.warn ul{background:#FFF8E6;border-color:#D9A441}
+.card.warn li{border-top-color:#F0DDB0;color:#3A2A10}
+.card.warn li:before{content:"!";left:13px;color:#C2410C}
 .dim{margin:16px 8px 0;color:#4C566C;font-size:12.5px;line-height:1.5;text-align:center;text-shadow:0 1px 0 rgba(255,255,255,.8)}
 </style>
 </head>
@@ -40,6 +45,15 @@ a{color:#2A5DB0;text-decoration:none}
 
 <div class="shots">
 <img src="../assets/iphone-trang-chu.jpg" alt="Trang chủ"><img src="../assets/iphone-trang-phim.jpg" alt="Trang phim"><img src="../assets/iphone-chon-tap.jpg" alt="Chọn tập khi đang xem"><img src="../assets/iphone-imdb.jpg" alt="Điểm IMDb cao">
+</div>
+
+<div class="card warn">
+<h2>&#9888; Lưu ý: quảng cáo cờ bạc</h2>
+<ul>
+<li>Phần lớn trang phim gắn quảng cáo cờ bạc, cá cược, cá độ bóng đá, casino, lô đề, game bài đổi thưởng (chèn giữa phim, in chữ / mã QR lên hình, hiện trên trang web). Đó là quảng cáo của trang phim, <b>không phải của Côn Bằng TV</b> — app không đặt, không nhận tiền, không giới thiệu các quảng cáo này</li>
+<li>Đánh bạc, cá độ trái phép — kể cả qua mạng — là <b>vi phạm pháp luật</b>, có thể bị xử phạt hành chính hoặc truy cứu trách nhiệm hình sự. Nhiều trang cờ bạc còn lừa đảo, chiếm đoạt tiền và thông tin ngân hàng</li>
+<li>Đừng bấm vào quảng cáo, đừng quét mã QR, đừng nạp tiền, không đưa mã OTP cho ai. Hãy nhắc người thân, nhất là trẻ em — và luôn tuân thủ pháp luật</li>
+</ul>
 </div>
 
 <div class="card">
@@ -61,7 +75,14 @@ a{color:#2A5DB0;text-decoration:none}
 </div>
 
 <div class="card">
-<h2>Mới trong bản 0.8.1</h2>
+<h2>Mới trong bản 0.8.2</h2>
+<ul>
+<li><b>Lưu ý quảng cáo cờ bạc:</b> app hiện lời lưu ý một lần khi mở — quảng cáo cờ bạc, cá cược trên các trang phim không phải của Côn Bằng TV, đánh bạc trái phép là vi phạm pháp luật, cách giữ an toàn cho mình và người thân. Trình phát nhắc ngắn mỗi ngày một lần; app hỏi trước khi mở trang web; xem lại ở Cài đặt → «Lưu ý: quảng cáo cờ bạc»</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Bản 0.8.1</h2>
 <ul>
 <li><b>Sửa lỗi mất mạng giữa tập:</b> trước đây khi Wi-Fi rớt lúc đang xem, app tưởng đã hết tập — tự chuyển sang tập sau và mất chỗ đang xem. Nay app giữ đúng chỗ đang xem và tự nối lại khi mạng có lại; mạng chưa có thì hiện nút «Thử lại» để xem tiếp từ chỗ đó</li>
 </ul>
